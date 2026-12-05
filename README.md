@@ -100,17 +100,6 @@ scripts/evaluate.py
 examples/quickstart.py
 ```
 
-## Citation
-
-```bibtex
-@article{gaterx,
-  title   = {GateRX: Mask-Routed Subset Experts with a Quality Gate for Multivariate
-             Time-Series Classification under Missing and Corrupted Sensors},
-  note    = {Under review},
-  year    = {2026}
-}
-```
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
